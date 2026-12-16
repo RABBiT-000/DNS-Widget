@@ -1,6 +1,5 @@
 Simple quick multiple custom DNS switch desktop widget for windows with basic customizations (made with claude code),
-i need constant DNS changing because of my isp, tried some free apps and they did not serve me well and i don't want to pay for a simple task.
-so i made one with a prompt on claude code. 
+i need constant DNS changing because of my isp, tried some free apps and they did not serve me well and i don't want to pay for a simple task. so i made one with a prompt on claude code. 
 no expert in this, use at your own risk.
 
 
